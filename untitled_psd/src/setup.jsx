@@ -1,8 +1,10 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+
 import './setup.css'
+import Background from './assets/Room/background/background.jsx';
+//import Effects from './assets/Room/effects/effects.jsx';
+//import Foreground from './assets/Room/foreground/foreground.jsx';
+import Midground from './assets/Room/midground/midground.jsx';
 
 function App() {
 
@@ -10,12 +12,9 @@ function App() {
     <div className="scene">
       <Background  />
       <Midground />
-      <foreground />
-      <Effects />
-
     </div>
 
-  )
+  );
 }
 
 export default App

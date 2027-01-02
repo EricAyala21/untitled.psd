@@ -1,0 +1,12 @@
+body{
+    background-image:url('../assets/Room/background/images/Moon_Background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    width:auto;
+    height:100vh;
+    z-index: 0;
+    background-color: transparent;
+
+}
